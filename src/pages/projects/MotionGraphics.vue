@@ -15,7 +15,7 @@
       </RouterLink>
     </div>
 
-    <p class="mt-4 text-base font-medium">
+    <p class="mt-4 text-sm font-medium sm:text-base">
       Project Overview: Collection of motion graphics and data
       visualization animations developed for digital media projects.
     </p>
@@ -28,7 +28,7 @@
           class="h-auto w-full"
         />
 
-        <figcaption class="mt-3 text-base font-medium italic">
+        <figcaption class="mt-3 text-sm font-medium italic sm:text-base">
           Animation for CMCC: The Rise of Wildfires in Europe
           (2001–2021)
         </figcaption>
@@ -41,7 +41,7 @@
           class="h-auto w-full"
         />
 
-        <figcaption class="mt-3 text-base font-medium italic">
+        <figcaption class="mt-3 text-sm font-medium italic sm:text-base">
           Animation: Coffee Consumption Patterns
           (January–October 2025)
         </figcaption>

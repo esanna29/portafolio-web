@@ -140,7 +140,7 @@ function scrollToSection(sectionId: string) {
   id="background"
   class="min-h-svh scroll-mt-14 bg-black px-6 py-16 text-white sm:px-12"
 >
-  <div class="grid gap-16 lg:grid-cols-2">
+  <div class="grid gap-16 text-base leading-relaxed sm:text-lg lg:grid-cols-2">
     <div>
       <h2 class="text-5xl font-medium tracking-tight sm:text-7xl">
         education

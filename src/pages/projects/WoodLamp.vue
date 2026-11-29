@@ -15,7 +15,7 @@
       </RouterLink>
     </div>
 
-    <p class="mt-4 text-base font-medium">
+    <p class="mt-4 text-sm font-medium sm:text-base">
       Project Overview: Technical drawing of a wood lamp developed
       in AutoCAD, including orthographic projections, dimensions,
       and construction details.

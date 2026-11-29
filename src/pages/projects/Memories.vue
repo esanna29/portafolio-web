@@ -15,7 +15,7 @@
       </RouterLink>
     </div>
 
-    <p class="mt-4 text-base font-medium">
+    <p class="mt-4 text-sm font-medium sm:text-base">
       Project Overview: 3D modeling project inspired by the Memphis
       design movement.
     </p>

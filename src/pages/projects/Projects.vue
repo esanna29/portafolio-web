@@ -50,7 +50,7 @@ const technicalProjects = [
       <h2
   class="mb-10 text-5xl font-medium tracking-tight
          sm:text-7xl lg:absolute lg:left-0 lg:top-1/2
-         lg:mb-0 lg:-translate-y-1/2 lg:text-8xl"
+         lg:mb-0 lg:-translate-y-1/2"
 >
   index
 </h2>
