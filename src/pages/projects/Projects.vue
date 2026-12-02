@@ -84,7 +84,7 @@ const technicalProjects = [
 
           <ProjectCard
   title="04.memories"
-  image="/images/memories-cover.png"
+  image="/images/memories-cover.jpg"
   image-position="50% 93%"
   to="/proyectos/memories"
 />

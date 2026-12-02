@@ -25,7 +25,7 @@
              lg:grid-cols-[1fr_0.47fr_0.71fr]"
     >
       <img
-        src="/images/memories-cover.png"
+        src="/images/memories-cover.jpg"
         alt="Memories: render completo dell’ambiente"
         class="h-auto w-full"
       />
@@ -46,7 +46,7 @@
       
       <div class="min-w-0 lg:relative lg:self-stretch">
   <img
-    src="/images/memories-poster.png"
+    src="/images/memories-poster.jpg"
     alt="Memories: poster del progetto"
     class="h-auto w-full lg:absolute lg:inset-0
            lg:h-full lg:object-contain lg:object-left-top"
